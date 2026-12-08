@@ -1,19 +1,9 @@
-<h1 align="center">Hi 👋, I'm Trevor Leong Thomas</h1>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=800&color=6EE7B7&center=true&vCenter=true&width=520&lines=Aspiring%20Software%20Engineering%20Student;Always%20learning" alt="Typing SVG" />
+  <img width="100%" src="https://github-stats-card-peach.vercel.app/api/card?username=trevorleong55&card=readme&theme=slate_orange&tagline=&about=Doing+web+developments+these+days&twitter=&linkedin=https%3A%2F%2Fwww.linkedin.com%2Fin%2Ftrevorleongthomas%2F&instagram=&website=https%3A%2F%2Ftrevorleongthomas.vercel.app%2F&animated=false&bg_anim=fireflies" alt="README profile card" />
 </p>
 
-- Currently working on various projects
-- Learning new things everyday
-
-### 🌐 Connect with me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/trevorleongthomas/)
+<p align="center">[LinkedIn](https://www.linkedin.com/in/trevorleongthomas/) · [Website](https://trevorleongthomas.vercel.app/)</p>
 
 ### 📊 GitHub Stats
 
-  <img width="100%" src="https://github-stats-card-peach.vercel.app/api/card?username=trevorleong55&card=combined&cards=stats%2Clangs%2Cstreak%2Crepos%2Ctrophy%2Cactivity%2Cprofile-details&theme=sakura-dream&tech=typescript%2Cjavascript%2Creact%2Cnextdotjs%2Ctailwindcss%2Cvite%2Cnodedotjs%2Cpostgresql%2Csupabase%2Cgit%2Cgooglecloud%2Cvercel%2Cgithubactions%2Ctensorflow&v=mt9t66v7" alt="GitHub Stats" />
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=trevorleong55&label=Profile%20views&color=6EE7B7&style=for-the-badge" alt="Profile views" />
-</p>
+  <img width="100%" src="https://github-stats-card-peach.vercel.app/api/card?username=trevorleong55&card=combined&cards=streak%2Cstats%2Clangs%2Cactivity&tech=typescript%2Cpython%2Copenjdk%2Ccplusplus%2Cphp%2Creact%2Ctailwindcss%2Cvite%2Cnodedotjs%2Cpostgresql%2Cgit%2Cvercel%2Ctensorflow&theme=slate_orange&bg_anim=fireflies&v=mxembofg" alt="GitHub Stats" />
